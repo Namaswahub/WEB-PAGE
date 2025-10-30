@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TIMER GRASSROOTS</title>
+    <link rel="stylesheet" href="Timer.css">
+</head>
+<body>
+    
+<header class="TIMER SPORTS">
+    <div class="header-container">
+        <a href="index.html" class="logo">
+            <div class="logo-icon"></div>
+        </a>
+        <h2>Grassroots sports</h2>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="Coaching school.html">Coaching school</a></li>
+            </ul>
+        </nav>
+    </div>
+</header> 
+
+<main>
+    <section class="slider-container">
+        <div class="slider-wrapper">
+            <div class="slide fade">
+                <img src="images/football.jpg.jpg" alt="Football">
+                <div class="slide-content">
+                    <h2>Football</h2>
+                    <p> How to tap talent from early age, nature it to the big stage.</p>
+                </div>
+            </div>
+
+            <div class="slide fade">
+                <img src="images/athletics.jpg.jpg" alt="Athletics">
+                <div class="slide-content">
+                    <h2>Athletics</h2>
+                    <p>Speed, strength, and endurance."A running Nation".</p>
+                </div>
+            </div>
+
+            <div class="slide fade">
+                <img src="images/schoolgames.jpg.jpeg" alt="School Games">
+                <div class="slide-content">
+                    <h2>School Games</h2>
+                    <p>Building tomorrow's champions today. School sports programs develop character, teamwork, and healthy lifestyles in our young athletes.</p>
+                </div>
+            </div>
+
+            <button class="prev" onclick="changeSlide(-1)">&#10094;</button>
+            <button class="next" onclick="changeSlide(1)">&#10095;</button>
+        </div>
+
+        <div class="dots-container">
+            <button class="dot" onclick="currentSlide(1)"></button>
+            <button class="dot" onclick="currentSlide(2)"></button>
+            <button class="dot" onclick="currentSlide(3)"></button>
+        </div>
+    </section>
+
+    <section class="sports-categories">
+        <h2>SPORTS NEWS ACROSS THE COUNTRY</h2>
+        <div class="categories-grid">
+            <div class="category-card">
+                <div class="category-image athletics-bg"></div>
+                <div class="category-content">
+                    <h3>Athletics</h3>
+                    <p>National cross country</p>
+                </div>
+            </div>
+
+            <div class="category-card">
+                <div class="category-image football-bg"></div>
+                <div class="category-content">
+                    <h3>Football</h3>
+                    <p>Football across the country</p>
+                </div>
+            </div>
+
+            <div class="category-card">
+                <div class="category-image schoolgames-bg"></div>
+                <div class="category-content">
+                    <h3>School Games</h3>
+                    <p>Inter-school sports competitions</p>
+                </div>
+            </div>
+
+            <div class="category-card">
+                <div class="category-image health-bg"></div>
+                <div class="category-content">
+                    <h3>Health Check</h3>
+                    <p>Sports health and awareness</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="media-section">
+        <h2>FKF President MR Hussein Muhamed</h2>
+        <p> on grassroots development.</p>
+        <audio controls>
+            <source src="audio/videoplayback.m4a" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+    </section>
+
+    <style>
+        .video-container {
+            position: relative;
+            width: 100%;
+            max-width: 500px;
+            margin-left: 10px;
+        }
+
+        .video-container video {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+    </style>
+
+    <section class="media-section">
+        <h2>Sports Media Center</h2>
+        
+        <h3>Podcasts</h3>
+        <p>Tune in to our weekly sports highlights podcast for the latest updates.</p>
+        <audio controls>
+            <source src="audio/podcast.mp3" type="audio/mpeg"> Your browser does not support the audio element.
+        </audio>
+        
+        <h3>Training Videos</h3>
+        <p>Explore our collection of training videos featuring expert coaching techniques.</p>
+        <div class="video-container">
+            <video controls>
+                <source src="vidios/training.mp4" type="video/mp4">
+                Your browser does not support the video element.
+            </video>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h3>Timer sports</h3>
+            <p>Your ultimate grassroots sports news and development.</p>
+        </div>
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#coaching school">Coaching school</a></li>
+                <li><a href="#news">News</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Contact Info</h3>
+            <p>Email: timersports.ac.ke</p>
+            <p>Phone: +254 225 123 420</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; Timer sports. All rights reserved.</p>
+    </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> News</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+        
+        .news-section {
+            background: white;
+            margin-bottom: 30px;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        
+        .news-section h2 {
+            color: #1e3c72;
+            margin-bottom: 20px;
+            font-size: 1.8em;
+            border-bottom: 3px solid #2a5298;
+            padding-bottom: 10px;
+        }
+        
+        .featured-image {
+            width: 100%;
+            max-height: 300px;
+            object-fit: cover;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+        
+        .news-item {
+            margin-bottom: 20px;
+            padding: 15px;
+            background: #f9f9f9;
+            border-left: 4px solid #2a5298;
+            border-radius: 4px;
+        }
+        
+        .news-item h3 {
+            color: #1e3c72;
+            margin-bottom: 8px;
+        }
+        
+        .news-item p {
+            line-height: 1.6;
+            color: #666;
+        }
+        
+        .sports-list {
+            list-style-position: inside;
+        }
+        
+        .sports-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+            line-height: 1.6;
+        }
+        
+        .sports-list li:last-child {
+            border-bottom: none;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        
+        table thead {
+            background-color: #1e3c72;
+            color: white;
+        }
+        
+        table th {
+            padding: 12px;
+            text-align: left;
+            font-weight: bold;
+        }
+        
+        table td {
+            padding: 12px;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        table tbody tr:hover {
+            background-color: #f5f5f5;
+        }
+        
+        .image-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .gallery-item {
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        
+        .gallery-item:hover {
+            transform: scale(1.05);
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+        }
+        
+        .gallery-caption {
+            padding: 10px;
+            background: #f0f0f0;
+            font-size: 0.9em;
+            color: #666;
+        }
+        
+        footer {
+            background-color: #1e3c72;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1> News</h1>
+        <p>sports updates</p>
+    </header>
+    
+    <div class="container">
+        
+
+        <div class="news-section">
+            <h2>top Stories</h2>
+            <img src="images/starlets.jpg" alt="Featured Sports" class="featured-image">
+            <div class="news-item">
+                <h3>The girls have done it!</h3>
+                <p>The women’s national team, the Harambee Starlets, have officially qualified for the 2026 Women’s Africa Cup of Nations (WAFCON) in Morocco.
+
+This achievement marks their long-awaited return to Africa’s premier women’s football tournament, sealed by a triumphant 1-0 victory over Gambia in the final qualifying round’s second leg at the Stade Lat Dior in Thiès, Senegal.</p>
+            </div>
+            <div class="news-item">
+                <h3>2025 National Cross Country Championships.</h3>
+                <p> Ebenyo and Chebor triumph at Kenyan Cross Country Championships.</p>
+            </div>
+        </div>
+        
+        <!-- Top Athletes List -->
+        <div class="news-section">
+            <h2> Top Performers This Season</h2>
+            <ul class="sports-list">
+                <li><strong>football:</strong> Kahawa Pride FC Gears Up for Road to the Kenyan Premier League</li>
+                <li><strong>Track & Field:</strong> Bernard Chepkwony and Hellen Chepkorir triumph in the men’s and women’s 42km individual races clocking 2:11:01 and 2:27:17 respectively in the concluded Nairobi Marathon.</li>
+                <li><strong>Today on kenyan academy:</strong> MOFA focuses on sports mentoring and develops and trains talent ranging in age from under 10 to under 18.</li>
+            </ul>
+        </div>
+        
+        <!-- Standings Table -->
+        <div class="news-section">
+            <h2>League Standings</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Position</th>
+                        <th>Team</th>
+                        <th>Wins</th>
+                        <th>Losses</th>
+                        <th>Points</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>KK Homeboyz</td>
+                        <td>4</td>
+                        <td>1</td>
+                        <td>13</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Bidco united</td>
+                        <td>3</td>
+                        <td>1</td>
+                        <td>10</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>poster rangers</td>
+                        <td>3</td>
+                        <td>1</td>
+                        <td>10</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Gor Mahia</td>
+                        <td>3</td>
+                        <td>1</td>
+                        <td>9</td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>AFC Leopards</td>
+                        <td>2</td>
+                        <td>0</td>
+                        <td>9</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        
+         
+        <div class="news-section">
+            <h2> Upcoming Events</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Event</th>
+                        <th>Time</th>
+                        <th>Location</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Nov 3, 2025</td>
+                        <td>Soccer: Under 17 Tournament</td>
+                        <td>8:00 am</td>
+                        <td>Dandora Stadium</td>
+                    </tr>
+                    <tr>
+                        <td>Nov 5, 2025</td>
+                        <td>Kipkeino Marathon</td>
+                        <td>8:30 am</td>
+                        <td>Kipchoge Keino Stadium</td>
+                    </tr>
+                    <tr>
+                        <td>Nov 7, 2025</td>
+                        <td>Governer Wamatangi Tournament</td>
+                        <td>10:00 AM</td>
+                        <td>Ruiru Stadium</td>
+                    </tr>
+                    <tr>
+                        <td>Nov 10, 2025</td>
+                        <td>Under 15 tournament</td>
+                        <td>9:00 AM</td>
+                        <td>Jakaranda Ground</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        
+        <!-- Image Gallery -->
+        <div class="news-section">
+            <h2>Sports Gallery</h2>
+            <div class="image-gallery">
+                <div class="gallery-item">
+                    <img src="images/un17.jpg" alt="Football">
+                    <div class="gallery-caption">Soccer: Under 17 Tournament</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/kip.jpg" alt="Basketball">
+                    <div class="gallery-caption">Kipkeino Marathon</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/wamatangi.jpeg" alt="Tennis">
+                    <div class="gallery-caption">Governer Wamatangi Tournament</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/un15.jpg" alt="Swimming">
+                    <div class="gallery-caption">Under 15 tournament</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        
+        <p>&copy; 2025 Sports News . All rights reserved.</p>
+    </footer>
+</body>
+</html>

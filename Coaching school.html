@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coaching School - DEVELOPMENT COACH</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+        
+        header {
+            background-color: #1a1a1a;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .navigation {
+            background-color: #333;
+            padding: 10px 0;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+        
+        .navigation ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .navigation a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 15px;
+            border-radius: 3px;
+            transition: background-color 0.3s;
+        }
+        
+        .navigation a:hover {
+            background-color: #ff6b35;
+        }
+        
+        .content-frame {
+            display: grid;
+            grid-template-columns: 250px 1fr;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .sidebar {
+            background-color: white;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            height: fit-content;
+        }
+        
+        .sidebar h3 {
+            color: #ff6b35;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+        
+        .sidebar ul {
+            list-style-position: inside;
+            line-height: 2;
+        }
+        
+        .sidebar a {
+            color: #333;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .sidebar a:hover {
+            color: #ff6b35;
+        }
+        
+        .main-content {
+            background-color: white;
+            padding: 30px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .main-content h2 {
+            color: #ff6b35;
+            margin-bottom: 20px;
+            font-size: 2em;
+        }
+        
+        .main-content p {
+            line-height: 1.8;
+            color: #555;
+            margin-bottom: 15px;
+        }
+        
+        .programs-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 30px 0;
+        }
+        
+        .programs-table th {
+            background-color: #ff6b35;
+            color: white;
+            padding: 15px;
+            text-align: left;
+            font-weight: bold;
+        }
+        
+        .programs-table td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        .programs-table tr:hover {
+            background-color: #f9f9f9;
+        }
+        
+        .image-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        
+        .gallery-item {
+            text-align: center;
+            background-color: #f9f9f9;
+            padding: 15px;
+            border-radius: 5px;
+            transition: transform 0.3s;
+        }
+        
+        .gallery-item:hover {
+            transform: translateY(-5px);
+        }
+        
+        .gallery-item img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 5px;
+            margin-bottom: 10px;
+        }
+        
+        .gallery-item p {
+            font-size: 0.95em;
+            color: #666;
+        }
+        
+        .features-list {
+            background-color: #f9f9f9;
+            padding: 20px;
+            border-left: 4px solid #ff6b35;
+            margin: 20px 0;
+        }
+        
+        .features-list h4 {
+            color: #ff6b35;
+            margin-bottom: 15px;
+        }
+        
+        .features-list ul {
+            list-style-position: inside;
+            line-height: 2;
+            color: #555;
+        }
+        
+        .features-list li {
+            margin-left: 10px;
+        }
+        
+        footer {
+            background-color: #1a1a1a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1> Coaching School</h1>
+        <p>Sports Knowledge  Through Expert Coaching</p>
+    </header>
+    
+    <div class="navigation">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="news.html">News</a></li>
+            <li><a href="Coaching school.html">Coaching School</a></li>
+        </ul>
+    </div>
+    
+    <div class="container">
+        <div class="content-frame">
+            
+            <aside class="sidebar">
+                <h3>Programs</h3>
+                <ul>
+                    <li><a href="#football">Sports science</a></li>
+                    <li><a href="#Nutrition">Nutrition</a></li>
+                    <li><a href="#GYM and Indor">School Games</a></li>
+                    <li><a href="#benefits">Program Benefits</a></li>
+                    <li><a href="#enrollment">Enrollment</a></li>
+                </ul>
+            </aside>
+            
+            <!-- Main Content -->
+            <main class="main-content">
+                <h2>Welcome to Our Coaching Academy</h2>
+                <p>
+                    TIMER Coaching School is dedicated to developing comprehensive coaching programs. 
+                    Our experienced coaches provide professional instruction across multiple sports disciplines, focusing on 
+                    skill development, teamwork, and character building.
+                </p>
+                
+                <!-- Image Gallery -->
+                <section class="image-gallery">
+                    <div class="gallery-item">
+                        <img src="images/sportsscience.jpeg" alt="sports science">
+                        <p><strong>Science of sports</strong><br>Professional training techniques</p>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/nutrition.jpg" alt="Nutrition">
+                        <p><strong>Good fuel better work rate</strong><br>professional health</p>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/gym.jpeg" alt="indoor">
+                        <p><strong>indoor workout</strong><br>gym instractions</p>
+                    </div>
+                </section>
+                
+                <!-- Programs Table -->
+                <h3 style="color: #ff6b35; margin-top: 40px; margin-bottom: 20px;">Our Programs</h3>
+                <table class="programs-table">
+                    <thead>
+                        <tr>
+                            <th>Program Name</th>
+                            <th>Age Group</th>
+                            <th>Duration</th>
+                            <th>Focus Area</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Youth Football Academy</td>
+                            <td>8- above years</td>
+                            <td>12 weeks</td>
+                            <td>Fundamentals & Teamwork</td>
+                        </tr>
+                        <tr>
+                            <td>Advanced Football</td>
+                            <td>18- above years</td>
+                            <td>16 weeks</td>
+                            <td>Advanced Techniques</td>
+                        </tr>
+                        <tr>
+                            <td>Athletics Sprint Training</td>
+                            <td>18- above years</td>
+                            <td>10 weeks</td>
+                            <td>Speed & Agility</td>
+                        </tr>
+                        <tr>
+                            <td>Long Distance Running</td>
+                            <td>12-18 years</td>
+                            <td>14 weeks</td>
+                            <td>Endurance Building</td>
+                        </tr>
+                        <tr>
+                            <td>Sports Health</td>
+                            <td>All ages</td>
+                            <td>8 weeks</td>
+                            <td>Competition Ready</td>
+                        </tr>
+                    </tbody>
+                </table>
+                
+                <!-- Features List -->
+                <section class="features-list" id="benefits">
+                    <h4>Why Choose Our Coaching School?</h4>
+                    <ul>
+                        <li>Certified and experienced coaches with professional credentials</li>
+                        <li>State-of-the-art training facilities and equipment</li>
+                        <li>Personalized training plans for each athlete</li>
+                        <li>Focus on physical development and mental toughness</li>
+                        <li>Regular performance assessments and progress tracking</li>
+                        <li>Small class sizes for individual attention</li>
+                        <li>Opportunities to compete in inter-school games</li>
+                        <li>Flexible scheduling to accommodate school calendars</li>
+                    </ul>
+                </section>
+                
+                <!-- Enrollment Info -->
+                <section id="enrollment" style="background-color: #f0f0f0; padding: 20px; border-radius: 5px; margin-top: 30px;">
+                    <h3 style="color: #ff6b35; margin-bottom: 15px;">How to Enroll</h3>
+                    <p>
+                        Ready to nature others? Follow these simple steps:
+                    </p>
+                    <ol style="margin-left: 20px; line-height: 2; color: #555;">
+                        <li>Visit our enrollment office or register online</li>
+                        <li>Select your preferred program and age group</li>
+                        <li>Complete the registration form with guardian information</li>
+                        <li>Pay the program fee</li>
+                        <li>Attend the first coaching session</li>
+                        <li>Start your journey to athletic excellence!</li>
+                    </ol>
+                </section>
+            </main>
+        </div>
+    </div>
+    
+    <footer>
+        <p>&copy; 2024  Sports School. All rights reserved.</p>
+        <p>Developing Champions | Building Character | Creating Leaders</p>
+    </footer>
+</body>
+</html>
